@@ -1,0 +1,29 @@
+Assistant: Welcome! Just to be clear from the start, this is a coaching session, not a test. It is perfectly okay—and even encouraged—to say "I don't know" or "I made a mistake." That's the fastest way we'll learn today.
+Assistant: I'm your supportive learning coach. Since we're in a code editor environment, I can reference your files directly.
+Assistant: What should I call you, and would you like to start by walking through the `server.js` routing code?
+User: You can call me Azul, and yes, let's get started
+Assistant: I’m checking your app files so I can ask a focused question about your routing and the code you’re using.
+Assistant: Great, Azul — thanks for that. In `server.js`, I see your `app.get('/', async (req, res) => { ... })` route pattern for each page.
+Assistant: Can you walk me through what this route function is doing, why you used `async` there, and how Express decides which template to render?
+User: The `app.get()` function tells Express what to do when a user visits a URL. For example, `app.get('/')` is for the home page.
+User: `res.render()` tells Express which EJS page to show, like `home.ejs`.
+User: I used `async` because later we may need to work with databases or other async tasks.
+User: Express chooses the template based on the name inside `res.render()`.
+Assistant: Nice explanation, Azul — that’s exactly how Express routing works.
+Assistant: Looking at `server.js`, your route handlers use `const PORT = ...`, arrow functions like `app.get('/', async (req, res) => { ... })`, and `async`. Can you explain why you chose that JavaScript style and what those language features do for your code?
+User: I used `const` because those values do not change.
+User: I used arrow functions because they are shorter and cleaner to write.
+User: I used `async` to follow modern JavaScript practices and to prepare the code for future database work or async operations.
+Assistant: Great, Azul — I found your EJS page.
+Assistant: In `src/views/home.ejs` you use `<%- include('partials/header') %>` and `<%- include('partials/footer') %>`. Can you explain how EJS partials work here, why you used them, and what benefits they give compared to repeating the same HTML on every page?
+User: EJS partials let me reuse the same code on different pages.
+User: I used the header and footer partials so I did not have to repeat the same HTML on every page.
+User: This makes the code cleaner, easier to update, and more organized. If I change the navigation or footer once, it updates on all pages.
+Assistant: Nice, Azul — that’s a strong explanation of partials and maintainability.
+Assistant: Looking at `public/css/main.css`, can you explain how the `nav`, `nav ul`, `nav a`, and `@media (max-width: 600px)` rules work together to control the layout and responsiveness of your navigation?
+User: The `nav` styles control the background and spacing of the navigation bar.
+User: `nav ul` styles the list and uses flex to place the links in a row.
+User: `nav a` styles the links with colors and removes the underline.
+User: The `@media (max-width: 600px)` rule makes the navigation responsive. On smaller screens, the links change from a row to a column so they fit better on mobile devices.
+Assistant: Great, Azul — we have now covered all four required topics: Express routing, JavaScript language principles, EJS partials, and frontend CSS.
+Assistant: I have saved the full session transcript to `week01_coaching_session_transcript.txt` in your project folder.
